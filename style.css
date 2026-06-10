@@ -1,0 +1,74 @@
+body{
+    margin: 0;
+    padding: 0;
+}
+.navbar{
+    background-color: rgb(99, 95, 95);
+    color: #fff;
+}
+.logo{
+    width: 30px;
+    margin: 5px;
+}
+.hero {
+    background-color: #1516158a;
+    padding: 60px 0;
+}
+
+.hero-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: auto;
+    padding: 0 40px;
+}
+
+.hero-content {
+    width: 50%;
+}
+
+.hero-content h1 {
+    font-size: 48px;
+    color: #fff;
+    margin-bottom: 20px;
+}
+
+.hero-content p {
+    font-size: 20px;
+    color: white;
+    margin-bottom: 25px;
+    line-height: 1.6;
+}
+
+.hero-image img {
+    width: 450px;
+    max-width: 100%;
+    border-radius: 10px;
+}
+
+@media (max-width: 768px) {
+    .hero-container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero-content {
+        width: 100%;
+        margin-bottom: 30px;
+    }
+
+    .hero-content h1 {
+        font-size: 32px;
+    }
+
+    .hero-image img {
+        width: 300px;
+    }
+}
+.card{
+    background: aliceblue;
+}
+.footer{
+    background-color: rgb(112, 98, 98);
+}
